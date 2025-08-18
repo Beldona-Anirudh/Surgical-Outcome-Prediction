@@ -1,5 +1,5 @@
 
-Surgical Outcome Prediction
+## Surgical Outcome Prediction
 
 Predicting the outcomes of surgeries is a critical step in improving healthcare decision-making. This project uses patient health data and machine learning to predict surgical outcomes, helping identify risk factors and improve pre-surgical planning.
 
@@ -7,7 +7,7 @@ The notebook walks through data exploration, preprocessing, visualization, and m
 
 
 
-What I Did
+## What I Did
 
   Explored the dataset – 
 
@@ -31,7 +31,7 @@ What I Did
 
 
 
-Machine Learning Approach
+## Machine Learning Approach
 
   Data Preprocessing
 
@@ -58,7 +58,7 @@ Machine Learning Approach
     Feature Importance → Identified which health factors contributed most to predicting surgical success.
 
 
-Key Insights
+## Key Insights
 
 Random Forest provided the best results, offering strong accuracy and robustness against overfitting.
 
@@ -68,7 +68,7 @@ The model’s ability to rank features by importance helps healthcare providers 
 
 
 
-Tech Stack
+## Tech Stack
 
 -> Python
 
@@ -85,7 +85,7 @@ Tech Stack
     Random Forest Classifier, train/test split, evaluation metrics
 
 
-How to Run It
+## How to Run It
 
   Clone the repo
 
@@ -106,7 +106,7 @@ How to Run It
     Now run the app file with the extension .py .
 
 
-Results & Conclusion
+## Results & Conclusion
 
 The Random Forest Classifier achieved the highest accuracy among tested models.
 
