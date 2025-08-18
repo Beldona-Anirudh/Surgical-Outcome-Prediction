@@ -1,5 +1,5 @@
 
-## Surgical Outcome Prediction
+# Surgical Outcome Prediction
 
 Predicting the outcomes of surgeries is a critical step in improving healthcare decision-making. This project uses patient health data and machine learning to predict surgical outcomes, helping identify risk factors and improve pre-surgical planning.
 
